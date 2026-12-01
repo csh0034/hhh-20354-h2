@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+.DS_Store
+*.zip
+REOPEN_COMMENT*.md
